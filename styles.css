@@ -1,10 +1,10 @@
 * { box-sizing: border-box; }
 :root {
-  --bg: #e2e8f0;
-  --card: #ffffff;
-  --text: #0f172a;
-  --muted: #475569;
-  --line: #cbd5e1;
+  --bg: #458eee;
+  --card: #f1f5f8;
+  --text: #000000;
+  --muted: #3c506d;
+  --line: #000000;
   --primary: #0f172a;
   --primary-2: #1e293b;
   --success-bg: #dcfce7;
