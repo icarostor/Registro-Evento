@@ -71,7 +71,7 @@ telefono.addEventListener('input', () => {
 });
 
 form.addEventListener('submit', (e) => {
-  if (APPS_SCRIPT_URL === 'PEGA_AQUI_TU_URL_DE_APPS_SCRIPT') {
+  if (APPS_SCRIPT_URL === '') {
     e.preventDefault();
     mostrarEstado('error', 'Primero debes pegar la URL de tu Apps Script en app.js.');
     return;
